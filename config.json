@@ -1,0 +1,17 @@
+{
+    "suavizado_ant": 0.7,
+    "suavizado_act": 0.3,
+
+    "margen": 0.05,
+
+    "min_detection_confidence": 0.6,
+    "min_tracking_confidence": 0.6,
+
+    "umbral_gesto": 35,
+    
+    "camara": {
+      "width": 640,
+      "height": 480,
+      "index": 0
+    }
+  }
